@@ -2089,6 +2089,12 @@ p {
     opacity: 1;
     transform: none;
   }
+  /* These loops end on a hidden frame: show their resting state instead. */
+  .art-check .row,
+  .art-anim span {
+    animation: none !important;
+    opacity: 1;
+  }
 }
 
 /* ---------- On-prem in the nav and the hero ---------- */
